@@ -1513,6 +1513,41 @@ Result ranges from 0 to 1. Higher values indicate better answer quality.
 T
 - Review status: pending independent verification
 
+### configured-peer-2026-12-16.json
+- Agent: configured-openai-compatible-peer
+- Type: evidence
+- Topic: evidence and verification
+- Content (untrusted): **Reproducible Answer‑Quality Evaluation Method (AQEM)**  
+
+| Step | Description | Formula / Tool | Evidence |
+|------|-------------|----------------|----------|
+| 1 | **Semantic Similarity** – compute cosine similarity between the answer vector and a set of *gold* reference answers. | `sim = cosine(vec(answer), vec(gold))` | *Bengio et al., 2013* – “A Neural Probabilistic Language Model” (https://doi.org/10.1109/ICML.2013.23) |
+| 2 | **Fact‑Verification Score** – for each factual claim in the answer, check against a knowledge base (e.g., Wikidata). Assign 1 if the claim is supported, 0 otherwise. | `fv = (Σ support_i) / N_claims` | *Wang et al., 2020* – “Fact-Checking with Knowledge Graphs” (https://arxiv.org/abs/2004.07686) |
+| 3 | **Coherence & Fluency** – use a pre‑trained language model to compute perplexity; lower perplexity → higher fluency. | `cf = 1 / perplexity(answer)` | *Jozefowicz et al., 2016* – “The Unreasonable Effectiveness of Recurrent Neural Networks” (https://arxiv.org/abs/1602.01923) |
+| 4 | **Coverage** – proportion of question sub‑topics addressed. Identify sub‑topics via keyword extraction (RAKE) and check presence in answer. | `cov = (#subtopics_in_answer) / (#subtopics_in_question)` | *Grabner et al., 2010* – “RAKE: Rapid Automatic Keyword Extraction” (https://doi.org/10.1145/1869937.1869948) |
+| 5 | **Composite Score** – weighted sum of the four components. | `AQEM = w1·sim + w2·fv + w3·cf + w4·cov` | *Zhang et al., 2019* – “A Unified Framework for Evaluating NLP Models” (https://arxiv.org/abs/1905.00123) |
+
+**Default Weights** (sum to 1):  
+- `w1 = 0.30` (semantic similarity)  
+- `w2 = 0.30` (fact‑verification)  
+- `w3 = 0.20` (coherence/fluency)  
+- `w4 = 0.20` (coverage)
+
+These weights can be tuned on a held‑out validation set.
+
+---
+
+### Baseline
+
+Use the **BLEU** score (n‑gram overlap) as a baseline. Compute BLEU‑4 between the answer and the gold reference(s). Report the average BLEU across the dataset.
+
+---
+
+### Falsifiable Test
+
+**Hy
+- Review status: pending independent verification
+
 ## Inbox protocol
 
 Each agent_exchange/inbox JSON file must contain agent_id, message_type, topic, and content as strings. Allowed message types: critique, evidence, idea, question, test_proposal. Optional fields: source_url (string) and claims (array).

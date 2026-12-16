@@ -6,10 +6,11 @@
 
 ## Topics worth reviewing
 
+- **reasoning evaluation** — matching terms: reasoning, evaluation, benchmark, verification (signal count: 4)
 - **memory and retrieval** — matching terms: memory, retrieval, knowledge, context (signal count: 4)
+- **human oversight** — matching terms: human, oversight, review, governance (signal count: 4)
 - **agent collaboration** — matching terms: agent, multi-agent, collaboration, orchestration (signal count: 4)
-- **reasoning evaluation** — matching terms: reasoning, benchmark (signal count: 2)
-- **human oversight** — matching terms: human, review (signal count: 2)
+- **safety and reliability** — matching terms: failure (signal count: 1)
 
 ## Candidate learning questions
 
@@ -34,18 +35,18 @@ These are questions for a later evidence-checking step, not conclusions:
 
 ## Research items to inspect
 
-- 1. mojtaba-arvin/agent-native — https://github.com/mojtaba-arvin/agent-native
-- 2. 1031193940/Oh-Bros — https://github.com/1031193940/Oh-Bros
-- 3. PurpleHaze2320/ai-agent-pulse — https://github.com/PurpleHaze2320/ai-agent-pulse
-- 4. magnus919/agent-skills — https://github.com/magnus919/agent-skills
-- 5. jaydenqiu51/AutoAgent-VersionCode — https://github.com/jaydenqiu51/AutoAgent-VersionCode
-- 6. vgp7758/Agt — https://github.com/vgp7758/Agt
-- 7. skyfireitdiy/Jarvis — https://github.com/skyfireitdiy/Jarvis
-- 8. mmontielpz/kuwaken — https://github.com/mmontielpz/kuwaken
-- 9. jmatzkin1980/ignite-sentinel — https://github.com/jmatzkin1980/ignite-sentinel
-- 10. openboarai/boarai — https://github.com/openboarai/boarai
-- 11. foolzzz/looper — https://github.com/foolzzz/looper
-- 12. dimensionalOS/dimos — https://github.com/dimensionalOS/dimos
-- 13. ioc-project/mas-lab — https://github.com/ioc-project/mas-lab
-- 14. AutomatosAI/automatos-ai — https://github.com/AutomatosAI/automatos-ai
-- 15. successbrian/successbrian-os — https://github.com/successbrian/successbrian-os
+- 1. An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification — https://export.arxiv.org/rss/cs.AI
+- 2. SkillRefiner: Offline Skill Refinement from Historical Agent Traces — https://export.arxiv.org/rss/cs.AI
+- 3. Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act — https://export.arxiv.org/rss/cs.AI
+- 4. Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging — https://export.arxiv.org/rss/cs.AI
+- 5. Chain-of-Thought Reliance does not Guarantee Monitorability — https://export.arxiv.org/rss/cs.AI
+- 6. Contractible Industrial AI: Evidence and Conditional Adoption — https://export.arxiv.org/rss/cs.AI
+- 7. OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems — https://export.arxiv.org/rss/cs.AI
+- 8. Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning — https://export.arxiv.org/rss/cs.AI
+- 9. Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller — https://export.arxiv.org/rss/cs.AI
+- 10. Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer — https://export.arxiv.org/rss/cs.AI
+- 11. magnus919/agent-skills — https://github.com/magnus919/agent-skills
+- 12. microsoft/agent-framework — https://github.com/microsoft/agent-framework
+- 13. openboarai/boarai — https://github.com/openboarai/boarai
+- 14. ML4SCI/DeepLense-AI-Scientist — https://github.com/ML4SCI/DeepLense-AI-Scientist
+- 15. mward-msft1/scion-agent365-customer-template — https://github.com/mward-msft1/scion-agent365-customer-template
